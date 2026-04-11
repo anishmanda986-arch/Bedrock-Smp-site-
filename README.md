@@ -1,1 +1,6 @@
-# Bedrock-Smp-site-
+bedrock-smp/
+ ├── package.json 
+ ├── index.html 
+ ├── src/
+      ├── App.jsx
+      ├── main.jsx
